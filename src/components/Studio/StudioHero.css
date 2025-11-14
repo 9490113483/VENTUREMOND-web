@@ -1,0 +1,63 @@
+.studio-hero {
+  padding: 100px 6%;
+  background: linear-gradient(180deg, #ffffff 0%, #eef3ff 100%);
+  text-align: center;
+}
+
+.studio-hero-container {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.studio-hero-title {
+  font-size: 42px;
+  color: #0b1221;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.studio-hero-subtext {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 28px;
+  line-height: 1.6;
+}
+
+.studio-hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.btn {
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn.primary {
+  background: linear-gradient(90deg, #0066ff, #00c7a6);
+  color: #fff;
+}
+
+.btn.outline {
+  border: 1px solid #0b1221;
+  color: #0b1221;
+  background: transparent;
+}
+
+@media (max-width: 600px) {
+  .studio-hero-title {
+    font-size: 30px;
+  }
+
+  .studio-hero-subtext {
+    font-size: 16px;
+  }
+
+  .studio-hero-buttons {
+    flex-direction: column;
+  }
+}

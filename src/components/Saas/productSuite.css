@@ -1,0 +1,42 @@
+.product-suite {
+  padding: 100px 10%;
+}
+
+.product-suite h2 {
+  text-align: center;
+  margin-bottom: 50px;
+  font-size: 38px;
+}
+
+.suite-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+.suite-card {
+  background: #fff;
+  border: 1px solid #eee;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.suite-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.status {
+  margin-top: 10px;
+  font-size: 16px;
+  padding: 6px 14px;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+.status.live { background: #eaffea; color: #2b9b2b; }
+.status.prototype { background: #fff7e6; color: #e29b00; }
+.status.research { background: #e8f1ff; color: #105cd6; }
+.status.concept { background: #f8e8ff; color: #a431c6; }

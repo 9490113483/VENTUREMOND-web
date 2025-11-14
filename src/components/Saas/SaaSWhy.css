@@ -1,0 +1,32 @@
+.saas-why {
+  padding: 100px 10%;
+  background: #f8f9ff;
+}
+
+.saas-why h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 36px;
+}
+
+.why-list {
+  max-width: 700px;
+  margin: auto;
+  list-style: none;
+  padding: 0;
+}
+
+.why-list li {
+  padding: 15px 20px;
+  background: #fff;
+  border: 1px solid #eee;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.why-list li:hover {
+  transform: translateX(5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+}

@@ -1,0 +1,31 @@
+.featured-product {
+  padding: 100px 10%;
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+  align-items: center;
+}
+
+.featured-content h2 {
+  font-size: 42px;
+}
+
+.featured-tag {
+  font-size: 20px;
+  color: #3a54ff;
+  margin-top: 5px;
+}
+
+.featured-description {
+  margin-top: 15px;
+  font-size: 18px;
+  color: #444;
+  max-width: 500px;
+}
+
+.featured-image {
+  width: 380px;
+  height: 300px;
+  background: #dde3ff;
+  border-radius: 16px;
+}
